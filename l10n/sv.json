@@ -31,7 +31,7 @@
     "The following users were not imported" : "Följande användare blev inte importerade",
     "All users were imported successfully" : "Alla användare blev importerade utan fel",
     "CSV import failed" : "CSV import misslyckades",
-    "Are you sure that you want to leave the group \"{name}\" ?" : "Är du säker att du vill lämna gruppen \"{groupName}\" ?",
+    "Are you sure that you want to leave the group \"{name}\" ?" : "Vill du verkligen lämna gruppen ”{name}”?",
     "Confirm leaving group" : "Bekräfta urträde ur grupp",
     "Cannot leave group without an administrator" : "Kan inte lämna gruppen utan en administrator",
     "Could not leave group due to a server error" : "Kunde inte lämna gruppen på grund av ett serverfel",
