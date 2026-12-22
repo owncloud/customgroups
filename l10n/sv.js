@@ -3,7 +3,7 @@ OC.L10N.register(
     {
     "Groups" : "Grupper",
     "Custom Groups" : "Anpassade grupper",
-    "The group name can not be empty or start with space. The group name should at least have 2 characters or maximum 64 characters. Or kindly check if a group with this name already exists" : "Gruppnamnet kan inte vara tomt eller börja med mellanslag. Gruppnamnet ska ha minst 2 tecken eller max 64 tecken. Eller vänligen kolla om en grupp med namnet redan finns.",
+    "The group name can not be empty or start with space. The group name should at least have 2 characters or maximum 64 characters. Or kindly check if a group with this name already exists" : "Gruppnamnet får inte vara tomt eller börja med mellanslag. Det måste vara mellan 2 och 64 tecken långt. Kontrollera också att namnet inte redan används.",
     "Could not rename group" : "Kunde inte namnge grupp",
     "Are you sure that you want to delete the group \"{groupName}\" ?" : "Är du säker att du vill radera gruppen \"{groupName}\" ?",
     "Confirm deletion of group" : "Bekräfta borttagning av grupp",
@@ -38,7 +38,7 @@ OC.L10N.register(
     "Cannot leave group without an administrator" : "Kan inte lämna gruppen utan en administrator",
     "Could not leave group due to a server error" : "Kunde inte lämna gruppen på grund av ett serverfel",
     "User \"{userId}\" does not exist" : "Användare \"{userId}\" finns inte",
-    "User \"{userId}\" is already a member of this group" : "Användare \"{userId}\" är redan en medlem av denna gruppen",
+    "User \"{userId}\" is already a member of this group" : "Användare \"{userId}\" är redan medlem i den här gruppen",
     "Could not add user to group" : "Kunde inte lägga till användare i gruppen",
     "Are you sure that you want to remove the member \"{name}\" ?" : "Är du säker på att du vill ta bort medlemmen \"{name}\" ?",
     "Confirm removal of member" : "Bekräfta borttagning av medlem",
@@ -47,7 +47,7 @@ OC.L10N.register(
     "Are you sure that you want to change your own permissions for the group \"{name}\" ?" : "Är du säker på att du vill ändra dina egna behörigheter för gruppen \"{name}\" ?",
     "Confirm role change" : "Bekräfta rolländringen",
     "Member (Guest)" : "Medlem (gäst)",
-    "Change role to \"member\"" : "Ändra roll till \"användare\"",
+    "Change role to \"member\"" : "Ändra roll till ”medlem”",
     "Change role to \"group owner\"" : "Ändra roll till \"gruppägare\"",
     "Remove member" : "Ta bort medlem",
     "Add member" : "Lägg till medlem",
@@ -62,9 +62,9 @@ OC.L10N.register(
     "Removed from group \"%2$s\"." : "Borttagen ifrån gruppen \"%2$s\".",
     "You have been removed from the group \"%2$s\" by \"%1$s\"." : "Du har blivit borttagen ifrån gruppen \"%2$s\" av \"%1$s\".",
     "Role change in group \"%1$s\"." : "Ändrad roll i gruppen \"%1$s\".",
-    "\"%1$s\" assigned the \"%3$s\" role for the group \"%2$s\" to you." : "\"%1$s\" tilldelade \"%3$s\" rollen för gruppen \"%2$s\" till dig.",
+    "\"%1$s\" assigned the \"%3$s\" role for the group \"%2$s\" to you." : "”%1$s” tilldelade dig rollen ”%3$s” i gruppen ”%2$s”.",
     "Unknown role" : "Okänd roll",
-    "Only group admins are allowed to create custom groups" : "Endast gruppadministratörer är tillåtna att skapa egna grupper",
+    "Only group admins are allowed to create custom groups" : "Endast gruppadministratörer får skapa egna grupper",
     "Allow creating multiple groups with the same name" : "Tillåt att skapa flera grupper med samma namn"
 },
 "nplurals=2; plural=(n != 1);");
